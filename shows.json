@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Garifuna Music — All Day",
+    "host": "LMB Radio",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "startHour": 0,
+    "startMinute": 0,
+    "endHour": 14,
+    "endMinute": 0,
+    "description": "Punta, paranda, and wanaragua from the morning through the early afternoon — the sound of our Garifuna roots, all day long.",
+    "genre": "Punta / Paranda / Wanaragua",
+    "artworkURL": "https://PASTE-YOUR-SHOW-COVER-LINK-HERE.jpg"
+  },
+  {
+    "name": "Afternoon Culture Show",
+    "host": "LMB Radio",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "startHour": 14,
+    "startMinute": 0,
+    "endHour": 17,
+    "endMinute": 0,
+    "description": "Every afternoon we teach our culture, our food, and our behavior — everything about the culture — for our family back home, Garifuna in the United States, and our youth learning who they are.",
+    "genre": "Culture / Language / Stories",
+    "artworkURL": "https://PASTE-YOUR-SHOW-COVER-LINK-HERE.jpg"
+  },
+  {
+    "name": "Garifuna Music — All Day",
+    "host": "LMB Radio",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "startHour": 17,
+    "startMinute": 0,
+    "endHour": 20,
+    "endMinute": 0,
+    "description": "The music keeps going into the evening: punta, paranda, and wanaragua for the whole family.",
+    "genre": "Punta / Paranda / Wanaragua",
+    "artworkURL": "https://PASTE-YOUR-SHOW-COVER-LINK-HERE.jpg"
+  },
+  {
+    "name": "Paranda Night (example)",
+    "host": "LMB Radio — example, edit me",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "startHour": 20,
+    "startMinute": 0,
+    "endHour": 24,
+    "endMinute": 0,
+    "description": "Example evening show so three different show covers show up in the app. Rename it to a real show of yours, change the time and these words, paste your own cover graphic link, or delete it in Config.swift.",
+    "genre": "Paranda / Punta",
+    "artworkURL": "https://PASTE-YOUR-SHOW-COVER-LINK-HERE.jpg"
+  }
+]

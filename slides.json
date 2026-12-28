@@ -1,0 +1,37 @@
+[
+  {
+    "imageURL": "https://PASTE-YOUR-SLIDESHOW-PICTURE-LINK-HERE.jpg",
+    "assetName": "",
+    "caption": "LMB Radio",
+    "subtitle": "The best music from every genre.",
+    "link": ""
+  },
+  {
+    "imageURL": "https://PASTE-YOUR-SLIDESHOW-PICTURE-LINK-HERE.jpg",
+    "assetName": "SlidePunta",
+    "caption": "Latest Mixes",
+    "subtitle": "Punta dancing — tap to download and share.",
+    "link": "mixes"
+  },
+  {
+    "imageURL": "https://PASTE-YOUR-SLIDESHOW-PICTURE-LINK-HERE.jpg",
+    "assetName": "SlideDrums",
+    "caption": "Afternoon Culture Show",
+    "subtitle": "The drums — our culture, our food, our behavior.",
+    "link": "schedule"
+  },
+  {
+    "imageURL": "https://PASTE-YOUR-SLIDESHOW-PICTURE-LINK-HERE.jpg",
+    "assetName": "SlideWanaragua",
+    "caption": "Station News",
+    "subtitle": "Wanaragua — announcements from LMB Radio.",
+    "link": "news"
+  },
+  {
+    "imageURL": "https://PASTE-YOUR-SLIDESHOW-PICTURE-LINK-HERE.jpg",
+    "assetName": "SlideParanda",
+    "caption": "Top 10 Chart",
+    "subtitle": "Paranda guitar — vote for your favorite songs.",
+    "link": "chart"
+  }
+]

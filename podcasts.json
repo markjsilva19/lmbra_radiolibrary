@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Culture Minute: Wanaragua",
+    "host": "Afternoon Culture Show",
+    "dateText": "December 2026",
+    "durationText": "About 1 minute",
+    "details": "Our first culture minute: the wanaragua dancer's mask and crown, the shells on the legs, the satire of the colonial masters, the house-to-house Christmas and New Year season, and the primero drum following the dancer. Paste this episode's audio file link in Config.swift to make it downloadable.",
+    "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg"
+  },
+  {
+    "title": "Afternoon Culture Show — Episode 1 (example)",
+    "host": "LMB Radio — example, edit me",
+    "dateText": "Example episode",
+    "durationText": "Example length",
+    "details": "Example episode so the Podcasts page looks full. Replace this with a real Afternoon Culture Show recording: change the title, date, length, and words, then paste your episode file link and cover graphic link in Config.swift.",
+    "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg"
+  },
+  {
+    "title": "Garifuna Language Lesson 1: Greetings (example)",
+    "host": "LMB Radio — example, edit me",
+    "dateText": "Example episode",
+    "durationText": "Example length",
+    "details": "Example lesson for our youth learning the language: greetings like \"Buiti binafi\" and \"Seremein\", said slowly so listeners can repeat along. Replace this with your real lesson recording and links in Config.swift.",
+    "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg"
+  },
+  {
+    "title": "Stories From Back Home (example)",
+    "host": "LMB Radio — example, edit me",
+    "dateText": "Example episode",
+    "durationText": "Example length",
+    "details": "Example episode for family stories and memories from back home, so the next generation can hear where we come from. Replace this with your real recording and links in Config.swift. Only share recordings you have permission to share.",
+    "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg"
+  },
+  {
+    "title": "Hudut: Our Food, Our Roots (example)",
+    "host": "LMB Radio — example, edit me",
+    "dateText": "Example episode",
+    "durationText": "Example length",
+    "details": "Example episode about our food: hudut — mashed plantain with coconut fish stew — and what it means to our people. Replace this with your real recording and links in Config.swift.",
+    "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg"
+  }
+]
