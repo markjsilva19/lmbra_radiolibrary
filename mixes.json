@@ -21,14 +21,31 @@
     "artworkURL": "https://PASTE-YOUR-COVER-IMAGE-LINK-HERE.jpg"
   },
   {
+    "title": "Wanaragua Mix20000000007",
+    "artist": "LMB Radio — example, edit me",
+    "details": "Example mix so the Mixes screen looks full. Replace this with your real wanaragua mix: change the title, artist, and words, then paste your music file link and cover graphic link in Config.swift.",
+    "downloadURL": "https://PASTE-YOUR-MIX-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-COVER-IMAGE-LINK-HERE.jpg"
+  },
+
+ {
     "title": "Wanaragua Mix",
     "artist": "LMB Radio — example, edit me",
     "details": "Example mix so the Mixes screen looks full. Replace this with your real wanaragua mix: change the title, artist, and words, then paste your music file link and cover graphic link in Config.swift.",
     "downloadURL": "https://PASTE-YOUR-MIX-FILE-LINK-HERE.mp3",
     "artworkURL": "https://PASTE-YOUR-COVER-IMAGE-LINK-HERE.jpg"
   },
+
+   {
+    "title": "labuga mix tape",
+    "artist": "LMB Radio — example, edit me",
+    "details": "Example mix so the Mixes screen looks full. Replace this with your real wanaragua mix: change the title, artist, and words, then paste your music file link and cover graphic link in Config.swift.",
+    "downloadURL": "https://PASTE-YOUR-MIX-FILE-LINK-HERE.mp3",
+    "artworkURL": "https://PASTE-YOUR-COVER-IMAGE-LINK-HERE.jpg"
+  },
+  
   {
-    "title": "Garifuna Roots Mix",
+    "title": "Garinagu mix  2027",
     "artist": "LMB Radio — example, edit me",
     "details": "Example mix so the Mixes screen looks full. Replace this with your real Garifuna roots mix: change the title, artist, and words, then paste your music file link and cover graphic link in Config.swift.",
     "downloadURL": "https://PASTE-YOUR-MIX-FILE-LINK-HERE.mp3",
