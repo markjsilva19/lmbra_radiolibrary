@@ -6,7 +6,7 @@
     "durationText": "About 1 minute",
     "details": "Our first culture minute: the wanaragua dancer's mask and crown, the shells on the legs, the satire of the colonial masters, the house-to-house Christmas and New Year season, and the primero drum following the dancer. Paste this episode's audio file link in Config.swift to make it downloadable.",
     "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
-    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg",
+    "artworkURL": "https://ia600803.us.archive.org/23/items/scratching_202612/Arms%20crossed.jpg",
     "videoURL": "https://dn710703.ca.archive.org/0/items/EditedToHellSkateboardFilm/Edited_to_Hell_Skateboard_Film.ia.mp4"
   },
   {
@@ -26,7 +26,7 @@
     "durationText": "Example length",
     "details": "Example lesson for our youth learning the language: greetings like \"Buiti binafi\" and \"Seremein\", said slowly so listeners can repeat along. Replace this with your real lesson recording and links in Config.swift.",
     "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
-    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg",
+    "artworkURL": "",
     "videoURL": "https://www.youtube.com/watch?v=sJHVh86w-mY"
   },
   {
@@ -36,7 +36,7 @@
     "durationText": "Example length",
     "details": "Example episode for family stories and memories from back home, so the next generation can hear where we come from. Replace this with your real recording and links in Config.swift. Only share recordings you have permission to share.",
     "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
-    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg",
+    "artworkURL": "https://ia600803.us.archive.org/23/items/scratching_202612/Hands%20high.jpg",
     "videoURL": ""
   },
   {
@@ -46,7 +46,7 @@
     "durationText": "Example length",
     "details": "Example episode about our food: hudut — mashed plantain with coconut fish stew — and what it means to our people. Replace this with your real recording and links in Config.swift.",
     "audioURL": "https://PASTE-YOUR-EPISODE-FILE-LINK-HERE.mp3",
-    "artworkURL": "https://PASTE-YOUR-EPISODE-COVER-LINK-HERE.jpg",
+    "artworkURL": "https://ia600803.us.archive.org/23/items/scratching_202612/Hands%20high.jpg",
     "videoURL": ""
   }
 ]
